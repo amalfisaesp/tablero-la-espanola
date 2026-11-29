@@ -510,7 +510,7 @@
   function esUrlValida(s) { return /^https?:\/\//i.test(String(s || '')); }
 
   function celdaHTML(cel) {
-    if (!cel || cel.t === '') return '';
+    if (!cel || cel.t === '') return '<span title="Sin dato" style="opacity:.45">—</span>';
     switch (cel.tipo) {
       case 'foto':
         // Solo miniatura si es URL cargable; si es un nombre de archivo, se muestra el texto.
